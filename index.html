@@ -232,8 +232,8 @@ h2::after{content:"";position:absolute;bottom:0;left:25%;width:50%;height:2px;
   box-shadow:0 12px 26px rgba(0,0,0,.66);overflow:hidden;margin-top:32px}
 .map-img{display:block;width:100%;height:auto}
 .map-marker{position:absolute;
-  left:calc(6 * 0.59% + 23%);
-  top:calc(6 * 0.38% + 34%);
+  left:calc(7 * 0.59% + 23%);
+  top:calc(7 * 0.38% + 34%);
   transform:translate(-50%,-50%);width:16px;height:16px;background:var(--gold);border:2px solid #fff;border-radius:50%;
   box-shadow:0 0 10px var(--gold),0 0 22px var(--gold);z-index:10;animation:pulse 2s infinite;
   transition:left 1.7s cubic-bezier(.22,.61,.36,1),top 1.7s cubic-bezier(.22,.61,.36,1),box-shadow .4s ease}
@@ -330,7 +330,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
     <a href="#oaths">Oaths</a>
     <a href="#journal">Journal</a>
   </nav>
-  <span class="nav-chip" id="chip" title="Journey to Mount Doom">6%</span>
+  <span class="nav-chip" id="chip" title="Journey to Mount Doom">7%</span>
   <div class="scrollprog" id="scrollprog" aria-hidden="true"></div>
 </header>
 
@@ -340,19 +340,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
     <p class="overline stage">The Lord of the Rings</p>
     <h1 class="stage">Fitness Tracker</h1>
     <div class="rule stage" aria-hidden="true"><i></i></div>
-    <p class="daily-quote stage">"Faithless is he that says farewell when the road darkens." - Gimli</p>
+    <p class="daily-quote stage">"I am no man!" - Éowyn</p>
 
     <!-- data-start must match VOYAGE_START in update_strava.py -->
     <section class="voyage reveal" id="voyage" data-start="2026-11-17" aria-label="Journey progress">
       <div class="voyage-head">
         <span class="overline">The Journey to Mount Doom</span>
-        <span class="voyage-pct" id="pct">6%</span>
+        <span class="voyage-pct" id="pct">7%</span>
       </div>
-      <div class="voyage-figure"><span class="count">175.5</span><span class="voyage-den">/ 2,863 km</span></div>
+      <div class="voyage-figure"><span class="count">205.6</span><span class="voyage-den">/ 2,863 km</span></div>
 
       <div class="voyage-track" id="track" role="img" aria-label="Progress along the road from the Shire to Mount Doom">
         <div class="voyage-road" aria-hidden="true"></div>
-        <div class="voyage-reveal" id="reveal" style="width:6%">
+        <div class="voyage-reveal" id="reveal" style="width:7%">
           <div class="voyage-grad" id="grad"></div>
         </div>
         <div class="voyage-sheen" aria-hidden="true"></div>
@@ -410,19 +410,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
         <div class="card reveal">
           <div class="stat-label">Cycling Distance</div>
           <div class="card-icon"><img src="wheel.svg" alt=""></div>
-          <div class="stat-number" data-stat="ride-dist">2130.5 km</div>
+          <div class="stat-number" data-stat="ride-dist">2160.6 km</div>
           <div class="stat-label">Leagues on Wheels</div>
         </div>
         <div class="card reveal">
           <div class="stat-label">Cycling Ascents</div>
           <div class="card-icon"><img src="mountain.svg" alt=""></div>
-          <div class="stat-number" data-stat="ride-elev">17029 m</div>
+          <div class="stat-number" data-stat="ride-elev">17271 m</div>
           <div class="stat-label">Mountains Climbed</div>
         </div>
         <div class="card reveal">
           <div class="stat-label">Cycling Time</div>
           <div class="card-icon"><img src="sand-timer.svg" alt=""></div>
-          <div class="stat-number" data-stat="ride-time">86.4 h</div>
+          <div class="stat-number" data-stat="ride-time">87.4 h</div>
           <div class="stat-label">Time in the Saddle</div>
         </div>
       </div>
@@ -464,7 +464,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
       <div class="map-card reveal" id="mapcard">
         <img src="middleearth2.jpeg" class="map-img" alt="Map of Middle-earth showing the road from the Shire to Mordor">
         <div class="map-marker" id="marker"></div>
-        <div class="map-overlay">The Journey to Mount Doom: 175.5 / 2,863 km travelled</div>
+        <div class="map-overlay">The Journey to Mount Doom: 205.6 / 2,863 km travelled</div>
       </div>
     </section>
 
@@ -490,13 +490,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
         <div class="card reveal">
           <div class="stat-label">Weekly Ride</div>
           <div class="card-icon"><img src="wheel.svg" alt=""></div>
-          <div class="stat-number">0 km</div>
+          <div class="stat-number">30.2 km</div>
           <div class="stat-label">Leagues on Wheels</div>
         </div>
         <div class="card reveal">
           <div class="stat-label">Weekly Ride Ascent</div>
           <div class="card-icon"><img src="mountain.svg" alt=""></div>
-          <div class="stat-number">0 m</div>
+          <div class="stat-number">242 m</div>
           <div class="stat-label">Mountains Climbed</div>
         </div>
       </div>
@@ -514,12 +514,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
           <p class="quest-status">A good start. 43.8 leagues still lie ahead.</p>
         </div>
         <div class="quest-card reveal">
-          <span class="quest-pct">24%</span>
+          <span class="quest-pct">39%</span>
           <div class="card-icon"><img src="scrolls.svg" alt=""></div>
           <h3>The Ride to Rohan</h3>
-          <p class="quest-sub">This moon: 48.7 / 200 leagues</p>
-          <div class="progress-track"><div class="progress-fill" style="width:24%;background:linear-gradient(90deg, #7a9e5a, #c9a23a);"></div></div>
-          <p class="quest-status">The journey begins. 151.3 leagues to go until the quest is done.</p>
+          <p class="quest-sub">This moon: 78.8 / 200 leagues</p>
+          <div class="progress-track"><div class="progress-fill" style="width:39%;background:linear-gradient(90deg, #7a9e5a, #c9a23a);"></div></div>
+          <p class="quest-status">A good start. 121.2 leagues still lie ahead.</p>
         </div>
       </div>
     </section>
@@ -527,13 +527,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold-bright);outlin
     <section id="journal">
       <div class="log reveal">
         <h2>Recent Journal Entries</h2>
-        <p><strong>Dec 12:</strong> <em>Zwift - Surfin' Safari in Watopia</em> — A fellowship of one, marching 10.1 leagues and conquering 0m of steep ascent.</p>
-                <p><strong>Dec 11:</strong> <em>Zwift - Surfin' Safari in Watopia</em> — A true Ranger's pace: 6.1 leagues traversed on foot, ascending 0m into the clouds.</p>
-                <p><strong>Dec 06:</strong> <em>Zwift - California Dreamin' in Watopia</em> — Faster than the horses of the Mark! 20.1 leagues ridden, with 106m of elevation conquered.</p>
-                <p><strong>Dec 05:</strong> <em>Afternoon Run</em> — You have walked where few dare to tread: 5.0 leagues and 35m of elevation behind you.</p>
-                <p><strong>Dec 04:</strong> <em>Zwift - Clarence Drive in Video</em> — A swift journey on the wings of the wind: 16.8 leagues ridden, 188m climbed.</p>
-                <p><strong>Dec 03:</strong> <em>Afternoon Run</em> — The path was long and the hills were high: 5.0 leagues covered, 34m climbed.</p>
-                <p><strong>Dec 03:</strong> <em>Lunch Ride</em> — A great gallop across the plains: 11.8 leagues covered, scaling 205m of mountains.</p>
+        <p><strong>Dec 13:</strong> <em>Zwift - The Midnight Sun Road in Video</em> — The wheels turned and the miles flew by: 30.2 leagues travelled, 242m of ascent achieved.</p>
+                <p><strong>Dec 12:</strong> <em>Zwift - Surfin' Safari in Watopia</em> — A true Ranger's pace: 10.1 leagues traversed on foot, ascending 0m into the clouds.</p>
+                <p><strong>Dec 11:</strong> <em>Zwift - Surfin' Safari in Watopia</em> — The eagles may fly, but you ran 6.1 leagues and climbed 0m on your own two feet!</p>
+                <p><strong>Dec 06:</strong> <em>Zwift - California Dreamin' in Watopia</em> — A swift journey on the wings of the wind: 20.1 leagues ridden, 106m climbed.</p>
+                <p><strong>Dec 05:</strong> <em>Afternoon Run</em> — A true Ranger's pace: 5.0 leagues traversed on foot, ascending 35m into the clouds.</p>
+                <p><strong>Dec 04:</strong> <em>Zwift - Clarence Drive in Video</em> — A great gallop across the plains: 16.8 leagues covered, scaling 188m of mountains.</p>
+                <p><strong>Dec 03:</strong> <em>Afternoon Run</em> — A true Ranger's pace: 5.0 leagues traversed on foot, ascending 34m into the clouds.</p>
       </div>
     </section>
 
@@ -669,8 +669,8 @@ if ('serviceWorker' in navigator) {
   })();
 
   var GOAL = 2863;
-  var rawTotal = parseFloat('175.5');
-  var bakedPct = parseFloat('6');
+  var rawTotal = parseFloat('205.6');
+  var bakedPct = parseFloat('7');
   var total = isNaN(rawTotal) ? (isNaN(bakedPct) ? 0 : bakedPct/100*GOAL) : rawTotal;
   var pct = Math.max(0, Math.min(100, total/GOAL*100));
 
